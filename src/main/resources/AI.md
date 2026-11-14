@@ -9,8 +9,7 @@
 * https://platform.openai.com/docs/guides/audio
 
 *
----
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/04587c2a-90f4-42a1-82ea-d47808e498a8" />
+
 
 ---
 <img width="1903" height="1047" alt="image" src="https://github.com/user-attachments/assets/cb0ad97b-3f4c-4c63-9229-1e5d8613ea2d" />
