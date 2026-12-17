@@ -1,4 +1,3 @@
-
 # **Deep Neural Network – Complete Solution**
 
 ## **(a) Draw the architecture of the network**
