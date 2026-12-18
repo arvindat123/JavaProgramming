@@ -1,6 +1,9 @@
 <img width="726" height="571" alt="image" src="https://github.com/user-attachments/assets/d62a0032-ef11-47cb-915d-b39b4aae092a" />
 
 # Solution: Multivariable Chain Rule \\(3 Marks\\)
+\[
+=2(x_1^2+x_2)+x_1
+\]
 
 **Given:**
 
